@@ -1,0 +1,70 @@
+Unnamed: 0,Unnamed: 1,Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5,Unnamed: 6,Unnamed: 7,Unnamed: 8,Unnamed: 9,Unnamed: 10,Unnamed: 11
+,,,,,,,,,,,
+,,,,,,,,,,,
+,    INSTRUCTIONS FOR THE DATASET,,,,,,,,,,ABOUT THIS TEMPLATE
+,,,,,,,,,,,
+,    This dataset contains 6 types of data which are part of the optimisation model.,,,,,,,,,,Use this file for input data into optimization model and export optimization results
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,1) Baseline diet:,,,,,,,,,Worksheet 1. properties
+,,"The reference diets for sub-Saharan Africa are provided to serve as the starting point for optimisation. These diets are based on food consumption expenditure from Household Living Standard Surveys, and represent the average diet at country level.",,,,,,,,,"All properties to be included in the optimisation model are contained in Column A. Any property added to this column will be automatically copied to Worksheet 2. Column B indicates whether a property is an amount or a category.  All properties should be per 100 g of each food product. Column C indicates the unit. All amounts provided should be expressed in this unit. Columns D and E indicate the upper and lower boundaries for each property, which define the constraints to be met. Cells can be left empty if no constraints are applied."
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,2) Nutritional constraints,,,,,,,,,
+,,"Nutritional constraints determine whether a diet can be considered healthy or 'nutritionally adequate'. The upper and lower limits of the nutritional properties are the boundaries used in the optimisation process. These daily reference values are based on the  international dietary reference intakes (DRI) of the Institute of Medicine (2006). Minimum values are based on RDA, or recommended dietary allowance, to meet nutrient requirements of all healthy individuals in the population. Maximum values are based on the UL, tolerable upper intake level, and AMDR, acceptable macronutrient distribution ranges.",,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,Worksheet 2. food items
+,,,,,,,,,,,"Column A contains the food items that belong to the baseline diet. The minimum and maximum grams per day are provided according to the Ghanean FBDG and AHEI serving recommendations. Column D contains information on the baseline diet. The baseline diets are the average diets per country per adult equivalent and day (countries - Ghana, Nigeria and Ethiopia)."
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,3) Food group constraints,,,,,,,,,Worksheet 3. food groups
+,,"Dietary constraints are set to optimise a hypothesis-based dietary pattern that follow certain dietary guidelines. These patterns are developed to meet certain nutritional and sustainability goals. The upper and lower limits of dietary properties can be used as a basis for optimising established food group compositions, taking into account the number of food items or quantities (g) within each group and the kilocalorie share within the overall diet.		",,,,,,,,,"Contains the food group minimun and maximum units or quantities and underlying calorie share. Three diets are to be tested: 1) HDB, 2) PHD 2.0 and 3) Data driven"
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,Worksheet 4. optimised diets                                                                                                              Output data of optimised diets compared to the baseline and distribution
+,,,,,,,,,,,
+,,,,,,,,,,,The preferred data format for the output of the optimised diet food composition.		
+,,,,,,,,,,,
+,,,,,,,,,,,Worksheet 5. optimised properties
+,,,,,,,,,,,Worksheet 5. optimised properties
+,,4) Food composition,,,,,,,,,
+,,"The nutrient composition of all provided food items per 100 g of the edible portion is given (e.g. energy, protein, vitamins, etc.). These values were obtained from the FAO/INFOODS food composition tables for West Africa (2019) and other sources.",,,,,,,,,"Preferred format for outputting data on the optimised diet properties (e.g. nutrients, price, environmental impact)."
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,5) Price data,,,,,,,,,
+,,"Price data is important for determining the cost of diets for reasons of affordability. Prices are given in local currencies, retrieved from household living standard surveys and represent time-adjusted prices per 100g at a national level. Prices are adjusted to August 2019 using country-specific food Consumer Price Index data representing the last time of data collection of Household Surveys. ",,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,6) Environmental impacts,,,,,,,,,
+,,"The environmental impact of products is an important factor in determining the sustainability of a diet. The environmental impacts were calculated using the Life Cycle Assessment (LCA) methodology, in line with ISO 14040/44 standards. This methodology captures the environmental impact of food from farm to household.",,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,References:,,,,,,,,,,
+,"1. Herforth, A. W., Bai, Y., Venkat, A., & Masters, W. A. (2025). The Healthy Diet Basket is a valid global standard that highlights lack of access to healthy and sustainable diets. Nature Food. https://doi.org/10.1038/s43016-025-01177-0",,,,,,,,,,
+,"2. Rockström, J., Thilsted, S. H., Willett, W. C., Gordon, L. J., Herrero, M., Hicks, C. C., Mason-D’Croz, D., Rao, N., Springmann, M., Wright, E. C., Agustina, R., Bajaj, S., Bunge, A. C., Carducci, B., Conti, C., Covic, N., Fanzo, J., Forouhi, N. G., Gibson, M. F., . . . DeClerck, F. (2025). The EAT–Lancet Commission on healthy, sustainable, and just food systems. The Lancet. https://doi.org/10.1016/s0140-6736(25)01201-2",,,,,,,,,,
+,,,,,,,,,,,
+,3. Institute of Medicine. (2006). Dietary Reference Intakes: the essential guide to nutrient requirements. In National Academies Press eBooks. The National Academies Press. https://doi.org/10.17226/11537,,,,,,,,,,
+,"4. Paris, J. M. G., Escobar, N., Falkenberg, T., Gupta, S., Heinzel, C., Verly, E., Junior, Jolliet, O., Borgemeister, C., & Nöthlings, U. (2024b). Optimised diets for achieving One Health: A pilot study in the Rhine-Ruhr Metropolis in Germany. Environmental Impact Assessment Review, 106, 107529. https://doi.org/10.1016/j.eiar.2024.107529",,,,,,,,,,
+,,,,,,,,,,,
+,"5. Vincent, A., Grande, F., Compaoré, E., Annor, A., Addy, P. A., Aburime, L. C., Ahmed, D., Bih Loh, A. M., Dahdouh Cabia, S., Deflache, N., Dembélé, F. M., Dieudonné, B., & Charrondière, U. R. (2020). FAO/INFOODS Food Composition Table for Western Africa FAO/INFOODS Food Composition Table for Western Africa (2019) User Guide & Condensed Food Composition Table / Table de composition des aliments FAO/INFOODS pour l’Afrique de l’Ouest (2019) Guide d’utilisation & table de composition des aliments condensée. FAO. Retrieved February 20, 2025, from https://openknowledge.fao.org/items/5fd48322-7e0f-487f-87f1-a5e0ebaf9e3c",,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,"6. Carson, J. a. S., Lichtenstein, A. H., Anderson, C. A., Appel, L. J., Kris-Etherton, P. M., Meyer, K. A., Petersen, K., Polonsky, T., & Van Horn, L. (2019). Dietary Cholesterol and Cardiovascular Risk: A Science Advisory From the American Heart Association. Circulation, 141(3). https://doi.org/10.1161/cir.0000000000000743",,,,,,,,,,
+,,,,,,,,,,,
+,"7. Broekema, R., Blonk, H., Koukouna, E., & van Paassen, M. (2019). Optimeal EU dataset. Blonk Consultants.",,,,,,,,,,

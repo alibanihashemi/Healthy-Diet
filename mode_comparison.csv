@@ -1,0 +1,4 @@
+Scenario,Status,Cost (GHS/day),GHG (kg CO₂eq/day),Baseline distance (g/day),Foods selected
+baseline_distance,Optimal,23.11883821266461,3.1744663326951126,275.9551966000001,76
+ghg,Optimal,10.933906447867827,1.4679096958740103,1640.32488,57
+price,Optimal,5.4943887826842515,2.0970547433360407,1527.3501356,57

@@ -1,0 +1,53 @@
+Healthy Diet Basket (HDB),Total energy content (kcal),Percentage of dietary energy,Minimum number of food items per food group,Maximum number of food items per food group,Unnamed: 5
+Starchy staples,1160,50,2,33,
+Vegetables,110,5,3,14,
+Fruits,160,7,2,14,
+Animal sourced foods,300,12.666666666666666,2,23,
+"Legumes, nuts and seeds",300,12.666666666666666,1,17,
+Oils and fats,300,12.666666666666666,1,8,
+Not applicable,0,0,0,25,
+total,2330,100.00000000000001,11,134,
+,,,,,
+,,,,,
+Eat Lancet Diet 2.0 - Planetary Health Diet (PHD),percapita recommended intake (grams per day),per capita recommended intake (kcal/day),Minimum amount  per food group,Maximum amount per food group,unit
+Whole grains,210,735,120,300,g
+Tubers and starchy roots,50,50,0,100,g
+Vegetables,300,95,200,600,g
+Fruits,200,145,100,300,g
+Tree nuts and peanuts,50,275,0,75,g
+Legumes,75,275,0,150,g
+Dairy products,250,145,0,500,g
+Chicken and other poultry,30,60,0,60,g
+Fish and shellfish,30,25,0,100,g
+Eggs,15,20,0,25,g
+"Beef, pork or lamb",15,45,0,30,g
+Unsaturated plant oils,40,355,20,80,g
+Palm and coconut oil,6,55,0,8,g
+"Lard, tallow and butter",5,37.15,0,10,g
+Sugary goods,30,115,0,30,g
+Not applicable,0,0,0,,g
+total,1306,2432.15,440,2368,
+ Sodium max allowed,<2000,,1500,2300,mg
+"note: sodium was removed from the food group list to avoid problems, but following the nutrient properties, it will reach the desirable amount of max 2000 mg",,,,,
+,,,,,
+,,,,,
+Exploratory Diet Optimisation,,,,,
+"Constraints applied to nutrients, minimize costs and GHGE",,,,,
+,,,,,
+Exploratory diet (closest to current one),Gram (based on current diet),Energy kcal (based on current diet),Minimum number of food items per food group,Maximum number of food items per food group,
+Alcoholic beverages,11.4123,8.620901,2,5,
+Animal and vegetable fats and oils,10.958300000000001,98.405156,3,6,
+Drinking water,222.32299999999998,0,1,1,
+Egg and egg products,2.7024000000000004,3.9995520000000004,1,1,
+Fish and other seafood,61.8949,135.90596600000003,3,7,
+Fruit and fruit products,61.128,91.34278699999999,6,13,
+Grains and grain-based products,242.17623,583.5948599000002,8,16,
+"Herbs, spices and condiments",19.50497,38.71999629999999,2,5,
+"Legumes, nuts and oilseeds",22.784299999999998,104.802455,3,6,
+Meat and meat products,15.811999999999998,23.609685,4,9,
+Milk and dairy products,22.9218,37.785336,2,4,
+Non-alcoholic beverages,10.6592,4.0583540000000005,2,5,
+Starchy roots and tubers,370.55350000000004,403.52238100000005,3,7,
+Sugar and confectionary,16.872200000000003,65.92535500000001,2,5,
+Vegetable and vegetable products,155.5795,69.192591,6,13,
+total,1247.2826,1669.4853752000001,48,103,

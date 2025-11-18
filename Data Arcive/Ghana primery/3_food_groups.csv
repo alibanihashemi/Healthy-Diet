@@ -1,0 +1,37 @@
+Healthy Diet Basket (HDB),Total energy content (kcal),Percentage of dietary energy,Minimum number of food items per food group,Maximum number of food items per food group
+Starchy staples,1160,50,2,33
+Vegetables,110,5,3,14
+Fruits,160,7,2,14
+Animal sourced foods,300,12.666666666666666,2,23
+"Legumes, nuts and seeds",300,12.666666666666666,1,17
+Oils and fats,300,12.666666666666666,1,8
+NA (Not Applicable),0,0,0,25
+total,2330,100.00000000000001,11,134
+,,,,
+,,,,
+Eat Lancet Diet 2.0 - Planetary Health Diet (PHD),percapita recommended intakeper day,per capita recommended intake (kcal/day),Minimum amount  per food group,Maximum amount per food group
+whole grains (g),210,735,120,300
+tubers and starchy roots (g),50,50,0,100
+vegetables (g),300,95,200,600
+fruits (g),200,145,100,300
+tree nuts and peanuts (g),50,275,0,75
+legumes (g),75,275,0,150
+dairy products (g),250,145,0,500
+chicken and other poultry (g),30,60,0,60
+fish and shellfish (g),30,25,0,100
+eggs (g),15,20,0,25
+"beef, pork, lamb (g)",15,45,0,30
+unsaturated plant oils (g),40,355,20,80
+palm and coconut oil (g),6,55,0,8
+"lard, tallow and butter (g)",5,37.15,0,10
+sugar (added or free) (g),30,115,0,30
+sodium  (mg) ,<2000,,1500,2300
+NA (not applicable) (g),0,0,0,
+total,1306,2432.15,1940,4668
+,,,,
+,,,,
+,,,,
+,,,,
+Exploratory Diet Optimisation,,,,
+No constraints applied to food groups,,,,
+"Constraints applied to nutrients, costs and environmental footprints (at the property sheet)",,,,

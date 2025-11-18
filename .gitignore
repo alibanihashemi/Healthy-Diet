@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.log
+*.pyc
+.DS_Store
+*.ipynb_checkpoints/
+.vscode/
+.idea/

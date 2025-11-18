@@ -1,0 +1,4 @@
+Scenario,Status,Cost (GHS/day),GHG (kg CO₂eq/day),Energy (kcal/day),Selected foods,Price mode
+price,Optimal,5.4943887826842515,2.0970547433360407,2329.9999965949996,57,Baseline prices
+ghg,Optimal,10.933906447867827,1.4679096958740103,2329.99999904,57,Baseline prices
+baseline_distance,Optimal,23.11883821266461,3.1744663326951126,2330.000000989,76,Baseline prices
